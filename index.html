@@ -1,676 +1,370 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Antonio Michael - Senior Programmer Analyst at Citi. Full-Stack Java Developer with 5+ years building enterprise solutions.">
-    <meta name="keywords" content="Antonio Michael, Senior Programmer Analyst, Citi, Java, Spring Boot, Hibernate, Full Stack Developer">
-    <meta name="author" content="Antonio Michael">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antonio Michael · Software Engineer</title>
+  <meta name="description" content="Antonio Michael is a software engineer at Citi building Java, Spring and Kafka systems for credit risk, and the founder of Bela Keyboard, the Tigrinya keyboard for iOS and Android.">
+  <meta name="author" content="Antonio Michael">
+  <link rel="canonical" href="https://www.antonio-michael.net/">
+  <meta name="theme-color" content="#0b0d12" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
 
-    <!-- Open Graph Meta Tags -->
-    <meta property="og:title" content="Antonio Michael - Software Engineer">
-    <meta property="og:description" content="Building reliable systems and smart AI-driven apps.">
-    <meta property="og:type" content="website">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.antonio-michael.net/">
+  <meta property="og:title" content="Antonio Michael · Software Engineer">
+  <meta property="og:description" content="Backend engineer at Citi. Founder of Bela Keyboard, the Tigrinya keyboard for iOS and Android.">
+  <meta property="og:image" content="https://www.antonio-michael.net/images/antonio-portrait.jpg">
+  <meta name="twitter:card" content="summary">
 
-    <title>Antonio Michael | Senior Programmer Analyst @ Citi</title>
+  <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Noto+Sans+Ethiopic:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/styles.css">
 
-    <!-- Favicon -->
-    <link rel="icon" type="image/x-icon" href="/favicon.ico">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var dark = saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
 
-    <!-- Styles -->
-    <link rel="stylesheet" href="/css/styles.css">
-
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
-    <!-- GSAP for animations -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
-
-    <!-- Particles.js for background effects -->
-    <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Antonio Michael",
+    "alternateName": "Antonyo Sereke Michael",
+    "url": "https://www.antonio-michael.net/",
+    "image": "https://www.antonio-michael.net/images/antonio-portrait.jpg",
+    "jobTitle": "Software Engineer",
+    "worksFor": { "@type": "Organization", "name": "Citi" },
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Maharishi International University" },
+    "address": { "@type": "PostalAddress", "addressLocality": "New York", "addressRegion": "NY", "addressCountry": "US" },
+    "sameAs": [
+      "https://www.linkedin.com/in/anthony-sereke/",
+      "https://github.com/anthony7412"
+    ],
+    "knowsAbout": ["Java", "Spring Boot", "Apache Kafka", "Swift", "Kotlin", "Natural Language Processing", "Generative AI"]
+  }
+  </script>
 </head>
 <body>
-    <!-- Preloader -->
-    <div class="preloader" id="preloader">
-        <div class="preloader-content">
-            <div class="loader-spinner"></div>
-            <h2 class="loader-text">Antonio Michael</h2>
-            <p class="loader-subtitle">Loading Portfolio...</p>
-        </div>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav-inner">
+      <a href="#top" class="brand" aria-label="Antonio Michael, home">
+        <span class="brand-mark">AM</span>
+        <span class="brand-name">Antonio Michael</span>
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#bela">Bela</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Switch colour theme">
+          <svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/></svg>
+        </button>
+        <button class="icon-btn menu-btn" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
     </div>
+  </header>
 
-    <!-- Particles Background -->
-    <div id="particles-js"></div>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="container nav-container">
-            <a href="#" class="logo">AM</a>
-
-            <div class="nav-menu" id="navMenu">
-                <ul class="nav-list">
-                    <li><a href="#home" class="nav-link">Home</a></li>
-                    <li><a href="#about" class="nav-link">About</a></li>
-                    <li><a href="#skills" class="nav-link">Skills</a></li>
-                    <li><a href="#certifications" class="nav-link">Certifications</a></li>
-                    <li><a href="#projects" class="nav-link">Projects</a></li>
-                    <li><a href="#experience" class="nav-link">Experience</a></li>
-                    <li><a href="#contact" class="nav-link">Contact</a></li>
-                </ul>
-            </div>
-
-            <div class="nav-actions">
-                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
-                    <i class="fas fa-moon"></i>
-                </button>
-                <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle menu">
-                    <span></span>
-                    <span></span>
-                    <span></span>
-                </button>
-            </div>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="dot"></span>Software Engineer · New York City</p>
+          <h1>I build reliable systems for finance, and products for my community.</h1>
+          <p class="lead">
+            Backend engineer at <strong>Citi</strong>, modernizing the Java services behind regulatory credit risk.
+            Founder of <strong>Bela Keyboard</strong>, the Tigrinya keyboard for iPhone and Android.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="mailto:antonyosereke25@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+              Get in touch
+            </a>
+            <a class="btn btn-ghost" href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.75h4V21H3V9.75Zm6.5 0h3.8v1.6h.06c.53-1 1.84-2.06 3.8-2.06 4.06 0 4.8 2.67 4.8 6.15V21h-4v-4.9c0-1.17-.02-2.68-1.63-2.68-1.64 0-1.89 1.28-1.89 2.6V21h-4V9.75Z"/></svg>
+              LinkedIn
+            </a>
+            <a class="btn btn-ghost" href="https://github.com/anthony7412" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" class="fill"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02a9.5 9.5 0 0 1 5 0c1.91-1.3 2.75-1.02 2.75-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.69-4.57 4.93.36.31.68.92.68 1.85v2.75c0 .27.18.58.69.48A10 10 0 0 0 12 2Z"/></svg>
+              GitHub
+            </a>
+          </div>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <div class="hero-text">
-                    <h1 class="hero-title">
-                        <span class="greeting">Hi, I'm</span>
-                        <span class="name">Antonio Michael</span>
-                    </h1>
-                    <h2 class="hero-subtitle">Senior Programmer Analyst @ Citi</h2>
-                    <p class="hero-tagline">Architecting enterprise solutions that power financial systems with 5+ years of full-stack expertise.</p>
-
-                    <div class="hero-cta">
-                        <a href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" class="btn btn-primary">
-                            <i class="fab fa-linkedin"></i> Connect on LinkedIn
-                        </a>
-                        <a href="https://github.com/jranthony703-source" target="_blank" class="btn btn-secondary">
-                            <i class="fab fa-github"></i> View GitHub
-                        </a>
-                    </div>
-                </div>
-
-                <div class="hero-visual">
-                    <div class="profile-card">
-                        <div class="profile-image">
-                            <img src="/images/Antonio.jpeg" alt="Antonio Michael" class="profile-img">
-                            <div class="profile-border"></div>
-                        </div>
-                    </div>
-                </div>
+        <div class="hero-photo reveal">
+          <img src="/images/antonio-portrait.jpg" alt="Portrait of Antonio Michael" width="448" height="560">
+          <div class="photo-badge">
+            <img src="/images/bela-icon.png" alt="" width="40" height="40">
+            <div>
+              <span class="badge-title">Bela Keyboard</span>
+              <span class="badge-sub">iOS &amp; Android</span>
             </div>
+          </div>
         </div>
+      </div>
 
-        <div class="scroll-indicator">
-            <span>Scroll Down</span>
-            <i class="fas fa-chevron-down"></i>
-        </div>
+      <div class="wrap">
+        <dl class="stats reveal">
+          <div><dt>8+ years</dt><dd>building production software</dd></div>
+          <div><dt>Millions</dt><dd>of trades processed per daily batch run at Citi</dd></div>
+          <div><dt>40,000</dt><dd>Tigrinya words in Bela's on-device prediction model</dd></div>
+          <div><dt>2 platforms</dt><dd>shipped solo: iPhone and Android</dd></div>
+        </dl>
+      </div>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="about section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p class="lead">
-                        I'm a seasoned Full-Stack Java Developer with over 5 years of hands-on experience designing and 
-                        implementing enterprise-grade web and desktop solutions that drive business success.
-                    </p>
-                    <p>
-                        Currently serving as a Senior Programmer Analyst at Citi, I architect and develop robust systems 
-                        that power critical financial operations in the heart of New York City. My expertise spans the entire 
-                        software development lifecycle (SDLC), where I apply Agile/Scrum methodologies to deliver high-quality, 
-                        scalable solutions aligned with user needs and corporate objectives.
-                    </p>
-                    <p>
-                        My technical arsenal includes Java EE, Spring Framework, Hibernate, JPA, REST APIs, and modern JavaScript 
-                        frameworks—tools I've mastered through years of building mission-critical applications. I'm passionate 
-                        about solving complex problems with elegant code, leveraging both traditional software engineering 
-                        principles and cutting-edge AI tools to accelerate development and create smarter solutions.
-                    </p>
-                    <p>
-                        With a Master's degree in Computer Science from Maharishi International University and certifications 
-                        in Google Data Analytics and advanced Java development, I bring both academic rigor and practical 
-                        expertise to every project I touch.
-                    </p>
-
-                    <div class="about-stats">
-                        <div class="stat-item">
-                            <h3>5+</h3>
-                            <p>Years Experience</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>10+</h3>
-                            <p>Projects Built</p>
-                        </div>
-                        <div class="stat-item">
-                            <h3>∞</h3>
-                            <p>Lines of Code</p>
-                        </div>
-                    </div>
-
-                    <a href="#" class="btn btn-outline" id="resumeBtn">
-                        <i class="fas fa-download"></i> Download Resume
-                    </a>
-                </div>
-            </div>
+    <!-- Bela -->
+    <section class="section" id="bela">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Featured product</p>
+          <h2>Bela Keyboard <span class="geez">ቤላ</span></h2>
+          <p class="section-lead">Typing in Ge'ez should feel as natural as typing in English. Bela is the keyboard I designed and built end to end so Tigrinya, Tigre and Amharic speakers can.</p>
         </div>
+
+        <article class="bela reveal">
+          <div class="bela-main">
+            <div class="bela-title">
+              <img src="/images/bela-icon.png" alt="Bela Keyboard app icon" width="72" height="72">
+              <div>
+                <h3>The Tigrinya keyboard for iPhone, iPad and Android</h3>
+                <p class="muted">Founder &amp; sole developer · May 2026 – present</p>
+              </div>
+            </div>
+
+            <ul class="feature-list">
+              <li><strong>Full Ge'ez syllabary.</strong> 33 base consonants with a one-tap popup for every vowel form.</li>
+              <li><strong>Phonetic typing.</strong> Type <code>selam</code> in Latin letters and get <span class="geez">ሰላም</span>.</li>
+              <li><strong>Bela Brain.</strong> On-device word completion and next-word prediction from a 40,000-word Tigrinya dictionary and 64,000 word pairs, built from 76,000 open-licensed documents with my own Python pipeline.</li>
+              <li><strong>Private by design.</strong> Suggestions learn from the user on the device. Nothing typed ever leaves the phone.</li>
+            </ul>
+
+            <div class="chips">
+              <span>Swift</span><span>SwiftUI</span><span>StoreKit</span><span>Kotlin</span><span>Android IME</span><span>Google Play Billing</span><span>Python</span><span>NLP</span>
+            </div>
+
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://groups.google.com/g/bela-keyboard-testers" target="_blank" rel="noopener">Join the Android beta</a>
+              <a class="btn btn-ghost" href="https://jranthony703-source.github.io/BelaKeyboard/AppStore/SupportPage.html" target="_blank" rel="noopener">Support &amp; privacy</a>
+            </div>
+          </div>
+
+          <div class="bela-demo" aria-label="Example of Bela's word prediction">
+            <div class="phone">
+              <div class="phone-text"><span class="geez">ሰላ</span><span class="caret"></span></div>
+              <div class="suggest">
+                <span class="geez">ሰላም</span><span class="geez">ሰላማት</span><span class="geez">ሰላምን</span>
+              </div>
+              <div class="keys geez" aria-hidden="true">
+                <span>ሀ</span><span>ለ</span><span>ሐ</span><span>መ</span><span>ሠ</span><span>ረ</span><span>ሰ</span><span>ሸ</span>
+                <span>ቀ</span><span>ቐ</span><span>በ</span><span>ተ</span><span>ቸ</span><span>ነ</span><span>ኘ</span><span>አ</span>
+                <span>ከ</span><span>ኸ</span><span>ወ</span><span>ዐ</span><span>ዘ</span><span>ዠ</span><span>የ</span><span>ደ</span>
+              </div>
+            </div>
+            <p class="demo-caption">Typing <span class="geez">ሰላ</span> suggests <span class="geez">ሰላም</span>. After <span class="geez">ሰላም</span>, Bela predicts <span class="geez">ከመይ</span> and <span class="geez">ደሓን</span>.</p>
+          </div>
+        </article>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills section">
-        <div class="container">
-            <h2 class="section-title">Technical Skills</h2>
-            <div class="skills-grid">
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="fas fa-code"></i>
-                    </div>
-                    <h3>Backend Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Java EE</span>
-                        <span class="skill-tag">Spring Framework</span>
-                        <span class="skill-tag">Hibernate</span>
-                        <span class="skill-tag">JPA</span>
-                        <span class="skill-tag">REST APIs</span>
-                        <span class="skill-tag">Servlet</span>
-                        <span class="skill-tag">Microservices</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="fas fa-laptop-code"></i>
-                    </div>
-                    <h3>Frontend Development</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">React</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">TypeScript</span>
-                        <span class="skill-tag">HTML5</span>
-                        <span class="skill-tag">CSS3</span>
-                        <span class="skill-tag">Tailwind CSS</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Database & Tools</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">MySQL</span>
-                        <span class="skill-tag">SQL</span>
-                        <span class="skill-tag">PostgreSQL</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">Agile/Scrum</span>
-                        <span class="skill-tag">SDLC</span>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <div class="category-icon">
-                        <i class="fas fa-robot"></i>
-                    </div>
-                    <h3>AI & Modern Tools</h3>
-                    <div class="skill-tags">
-                        <span class="skill-tag">Python</span>
-                        <span class="skill-tag">Cursor AI</span>
-                        <span class="skill-tag">GitHub Copilot</span>
-                        <span class="skill-tag">Claude</span>
-                        <span class="skill-tag">ChatGPT</span>
-                        <span class="skill-tag">AI Integration</span>
-                    </div>
-                </div>
-            </div>
+    <!-- Experience -->
+    <section class="section alt" id="experience">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Experience</p>
+          <h2>Where I've worked</h2>
         </div>
+
+        <ol class="timeline">
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="when">Jul 2023 – Present</span>
+              <span class="where">New York City</span>
+            </div>
+            <div class="job-body">
+              <h3>Software Engineer <span class="at">· Citi</span></h3>
+              <p class="muted">Counterparty Credit Risk Technology</p>
+              <p>Building and modernizing the Java services that calculate regulatory credit exposure for securities financing transactions.</p>
+              <ul>
+                <li>Modernize regulatory risk calculations (Exposure at Default, Basel IV) into reusable, well-tested Java and Spring components.</li>
+                <li>Migrate legacy batch processing to Spring Batch, processing millions of trades per daily run.</li>
+                <li>Build event-driven integrations with Apache Kafka and high-volume financial data pipelines.</li>
+                <li>Lead reconciliation and validation between legacy and modernized systems, from UAT through release.</li>
+              </ul>
+              <div class="chips small"><span>Java 17</span><span>Spring Boot</span><span>Spring Batch</span><span>Kafka</span><span>Oracle</span><span>MongoDB</span><span>AutoSys</span><span>JUnit</span></div>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="when">May 2026 – Present</span>
+              <span class="where">Remote</span>
+            </div>
+            <div class="job-body">
+              <h3>Founder &amp; Mobile Developer <span class="at">· Bela Keyboard</span></h3>
+              <p>Built and shipped a Tigrinya/Ge'ez keyboard for iOS and Android end to end: typing engine, on-device word prediction, in-app purchases, and App Store and Google Play releases.</p>
+              <div class="chips small"><span>Swift</span><span>SwiftUI</span><span>Kotlin</span><span>Python</span><span>StoreKit</span><span>Play Billing</span></div>
+            </div>
+          </li>
+
+          <li class="job reveal">
+            <div class="job-meta">
+              <span class="when">Jan 2017 – Feb 2022</span>
+              <span class="where">Emmanuel IT Solutions</span>
+            </div>
+            <div class="job-body">
+              <h3>Java Software Developer <span class="at">· Emmanuel IT Solutions Provider</span></h3>
+              <p>Built enterprise web and desktop applications in Java across the full software development lifecycle, in Agile/Scrum teams.</p>
+              <ul>
+                <li>Designed and developed backend services and REST APIs with Java EE and Spring.</li>
+                <li>Built data access layers with JPA/Hibernate on MySQL.</li>
+                <li>Contributed front-end features in JavaScript and delivered releases aligned with business requirements.</li>
+              </ul>
+              <div class="chips small"><span>Java</span><span>Spring</span><span>Java EE</span><span>JPA/Hibernate</span><span>REST</span><span>MySQL</span></div>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <!-- Certifications Section -->
-    <section id="certifications" class="certifications section">
-        <div class="container">
-            <h2 class="section-title">Certifications & Achievements</h2>
-            <div class="certifications-grid">
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fab fa-google"></i>
-                    </div>
-                    <h3>Google Data Analytics</h3>
-                    <p class="cert-issuer">Google via Coursera</p>
-                    <p class="cert-date">Oct 2022</p>
-                    <div class="cert-badge">Professional Certificate</div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fab fa-java"></i>
-                    </div>
-                    <h3>Functional Programming with Java</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">Jul 2022</p>
-                    <div class="cert-badge">Verified Certificate</div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fas fa-project-diagram"></i>
-                    </div>
-                    <h3>Software Design: Modeling with UML</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">Jul 2022</p>
-                    <div class="cert-badge">Verified Certificate</div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fas fa-database"></i>
-                    </div>
-                    <h3>Java: Data Structures</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">Jun 2022</p>
-                    <div class="cert-badge">Verified Certificate</div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fas fa-cube"></i>
-                    </div>
-                    <h3>Java Object-Oriented Programming</h3>
-                    <p class="cert-issuer">LinkedIn Learning</p>
-                    <p class="cert-date">May 2022</p>
-                    <div class="cert-badge">Verified Certificate</div>
-                </div>
-
-                <div class="cert-card">
-                    <div class="cert-icon">
-                        <i class="fas fa-graduation-cap"></i>
-                    </div>
-                    <h3>Master's Degree - Computer Science</h3>
-                    <p class="cert-issuer">Maharishi International University</p>
-                    <p class="cert-date">2022 - 2024</p>
-                    <div class="cert-badge">Graduate Degree</div>
-                </div>
-            </div>
+    <!-- Projects -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Projects</p>
+          <h2>Other things I've built</h2>
         </div>
+
+        <div class="cards">
+          <article class="card reveal">
+            <p class="card-year">2025</p>
+            <h3>AI Expense Tracker</h3>
+            <p>Receipt scanning with OCR, automatic categorization, budget tracking and AI-generated spending insights.</p>
+            <div class="chips small"><span>Python</span><span>Flask</span><span>OCR</span><span>LLM</span></div>
+            <a class="card-link" href="https://github.com/anthony7412/expense-tracker" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-year">2022</p>
+            <h3>Rental Apartment Service</h3>
+            <p>Scalable rental marketplace built as microservices: Kafka between services, Redis caching, Elasticsearch for search, deployed on Kubernetes.</p>
+            <div class="chips small"><span>Spring Boot</span><span>Kafka</span><span>Redis</span><span>Elasticsearch</span><span>PostgreSQL</span><span>Kubernetes</span></div>
+          </article>
+
+          <article class="card reveal">
+            <p class="card-year">2022</p>
+            <h3>Blue-Collar Services Platform</h3>
+            <p>Spring Boot application connecting customers with local trade workers, with a layered REST API and relational persistence.</p>
+            <div class="chips small"><span>Java</span><span>Spring Boot</span><span>REST</span><span>JPA</span></div>
+            <a class="card-link" href="https://github.com/anthony7412/BLUE-COLLAR-SERVICE-SPRING-BOOT" target="_blank" rel="noopener">View code <span aria-hidden="true">→</span></a>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects section">
-        <div class="container">
-            <h2 class="section-title">Featured Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop" alt="AI Expense Tracker">
-                        <div class="project-overlay">
-                            <i class="fas fa-receipt"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>AI Expense Tracker</h3>
-                        <p>
-                            An intelligent expense tracking application that uses AI to categorize transactions,
-                            provide insights, and help users manage their finances better. Built with React and Python.
-                        </p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Python</span>
-                            <span>AI/ML</span>
-                            <span>REST API</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-small btn-primary">View Project</a>
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=800&h=600&fit=crop" alt="FocusForge App">
-                        <div class="project-overlay">
-                            <i class="fas fa-bullseye"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>FocusForge</h3>
-                        <p>
-                            A productivity app that combines task management, Pomodoro timers, and focus tracking
-                            to help users stay productive. Features AI-powered task prioritization.
-                        </p>
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>Express</span>
-                            <span>MongoDB</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-small btn-primary">View Project</a>
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1455849318743-b2233052fcff?w=800&h=600&fit=crop" alt="Tigrinya Proverb Widget">
-                        <div class="project-overlay">
-                            <i class="fas fa-quote-left"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Tigrinya Proverb Widget</h3>
-                        <p>
-                            A beautiful widget that displays traditional Tigrinya proverbs with translations.
-                            Preserving cultural wisdom through modern technology.
-                        </p>
-                        <div class="project-tags">
-                            <span>JavaScript</span>
-                            <span>CSS</span>
-                            <span>API</span>
-                            <span>i18n</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-small btn-primary">View Project</a>
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop" alt="Banking Microservices">
-                        <div class="project-overlay">
-                            <i class="fas fa-server"></i>
-                        </div>
-                    </div>
-                    <div class="project-content">
-                        <h3>Banking Microservices Platform</h3>
-                        <p>
-                            Enterprise-grade microservices architecture for credit risk assessment.
-                            Handles high-volume transactions with robust error handling and monitoring.
-                        </p>
-                        <div class="project-tags">
-                            <span>Java</span>
-                            <span>Spring Boot</span>
-                            <span>Kafka</span>
-                            <span>PostgreSQL</span>
-                        </div>
-                        <div class="project-links">
-                            <a href="#" class="btn btn-small btn-primary">View Project</a>
-                            <a href="#" class="project-link"><i class="fab fa-github"></i></a>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Skills -->
+    <section class="section alt" id="skills">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="kicker">Skills</p>
+          <h2>What I work with</h2>
         </div>
+
+        <div class="skills">
+          <div class="skill reveal">
+            <h3>Backend</h3>
+            <p>Java 17, Spring Boot, Spring Batch, Java EE, REST APIs, microservices, JPA/Hibernate</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Data &amp; messaging</h3>
+            <p>Apache Kafka, Oracle, MongoDB, PostgreSQL, MySQL, Redis, Elasticsearch</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Mobile</h3>
+            <p>Swift, SwiftUI, iOS keyboard extensions, StoreKit, Kotlin, Android IME, Google Play Billing</p>
+          </div>
+          <div class="skill reveal">
+            <h3>AI &amp; language</h3>
+            <p>Generative AI and LLM apps, natural language processing, corpus pipelines in Python</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Delivery</h3>
+            <p>Agile/Scrum, full SDLC ownership, UAT and reconciliation, Maven, AutoSys, Git, Kubernetes</p>
+          </div>
+          <div class="skill reveal">
+            <h3>Languages</h3>
+            <p>English, Tigrinya <span class="geez">ትግርኛ</span>, Amharic <span class="geez">አማርኛ</span></p>
+          </div>
+        </div>
+
+        <div class="edu reveal">
+          <div>
+            <h3>M.S. Computer Science</h3>
+            <p class="muted">Maharishi International University · 2022 – 2024</p>
+          </div>
+          <div>
+            <h3>Certifications</h3>
+            <p class="muted">Google Data Analytics Professional Certificate · Functional Programming with Java · Java Data Structures · Java OOP · Software Design with UML</p>
+          </div>
+        </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience" class="experience section">
-        <div class="container">
-            <h2 class="section-title">Professional Experience</h2>
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Senior Programmer Analyst</h3>
-                            <span class="company">Citi</span>
-                            <span class="duration">Aug 2023 - Present</span>
-                        </div>
-                        <div class="timeline-body">
-                            <p class="department">New York City Metropolitan Area</p>
-                            <ul class="achievements">
-                                <li>
-                                    Leading the design and implementation of enterprise-grade financial systems, ensuring 
-                                    high availability and performance for mission-critical operations
-                                </li>
-                                <li>
-                                    Architecting microservices using Java EE and Spring Framework to support complex business 
-                                    logic and regulatory compliance requirements
-                                </li>
-                                <li>
-                                    Implementing RESTful APIs and integrating with multiple enterprise systems to enable 
-                                    seamless data flow across organizational boundaries
-                                </li>
-                                <li>
-                                    Applying Agile/Scrum methodologies to deliver projects on time while maintaining code 
-                                    quality and best practices
-                                </li>
-                                <li>
-                                    Mentoring team members on full-stack development practices, architectural patterns, and 
-                                    modern development tools
-                                </li>
-                            </ul>
-                            <div class="tech-stack">
-                                <span>Java EE</span>
-                                <span>Spring</span>
-                                <span>Hibernate</span>
-                                <span>JPA</span>
-                                <span>REST API</span>
-                                <span>MySQL</span>
-                                <span>Microservices</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Software Engineer</h3>
-                            <span class="company">Liya Enterprise</span>
-                            <span class="duration">Feb 2020 - Feb 2022</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul class="achievements">
-                                <li>
-                                    Developed full-stack web applications using Java, Spring Framework, and modern JavaScript, 
-                                    serving thousands of users
-                                </li>
-                                <li>
-                                    Designed and implemented database schemas using Hibernate ORM and JPA, optimizing query 
-                                    performance and data integrity
-                                </li>
-                                <li>
-                                    Built RESTful web services to support frontend applications and third-party integrations
-                                </li>
-                                <li>
-                                    Collaborated with cross-functional teams in an Agile environment to deliver features that 
-                                    met business requirements and user needs
-                                </li>
-                            </ul>
-                            <div class="tech-stack">
-                                <span>Java</span>
-                                <span>Spring</span>
-                                <span>Hibernate</span>
-                                <span>REST</span>
-                                <span>JavaScript</span>
-                                <span>MySQL</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-marker"></div>
-                    <div class="timeline-content">
-                        <div class="timeline-header">
-                            <h3>Java Software Developer</h3>
-                            <span class="company">Emmanuel IT Solutions Provider</span>
-                            <span class="duration">Jan 2017 - Jan 2020</span>
-                        </div>
-                        <div class="timeline-body">
-                            <ul class="achievements">
-                                <li>
-                                    Developed enterprise Java applications following SDLC best practices and design patterns
-                                </li>
-                                <li>
-                                    Implemented server-side logic using Servlets, JSP, and Spring Framework to create 
-                                    robust web applications
-                                </li>
-                                <li>
-                                    Worked with relational databases to design schemas, write complex SQL queries, and 
-                                    optimize database performance
-                                </li>
-                                <li>
-                                    Participated in code reviews and contributed to establishing coding standards and 
-                                    development best practices
-                                </li>
-                            </ul>
-                            <div class="tech-stack">
-                                <span>Java</span>
-                                <span>Servlet</span>
-                                <span>Spring</span>
-                                <span>SQL</span>
-                                <span>JSP</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="wrap contact-inner reveal">
+        <p class="kicker">Contact</p>
+        <h2>Let's talk.</h2>
+        <p class="section-lead">Engineering roles, collaborations, or ideas for Bela. The fastest way to reach me is email.</p>
+        <div class="cta-row center">
+          <a class="btn btn-primary btn-lg" href="mailto:antonyosereke25@gmail.com">antonyosereke25@gmail.com</a>
+          <a class="btn btn-ghost btn-lg" href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" rel="noopener">Message on LinkedIn</a>
         </div>
+      </div>
     </section>
+  </main>
 
-    <!-- Contact Section -->
-    <section id="contact" class="contact section">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Connect!</h3>
-                    <p>
-                        I'm always open to discussing new projects, creative ideas, or opportunities to be part of your visions.
-                        Feel free to reach out through the form or connect with me on LinkedIn.
-                    </p>
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <p>© <span id="year">2026</span> Antonio Michael <span class="sep">·</span> <span class="geez">ኣንቶንዮ ሰረቐ ሚካኤል</span></p>
+      <p class="footer-links">
+        <a href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://github.com/anthony7412" target="_blank" rel="noopener">GitHub</a>
+        <a href="mailto:antonyosereke25@gmail.com">Email</a>
+      </p>
+    </div>
+  </footer>
 
-                    <div class="contact-methods">
-                        <a href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" class="contact-method">
-                            <i class="fab fa-linkedin"></i>
-                            <div>
-                                <h4>LinkedIn</h4>
-                                <p>Connect with me</p>
-                            </div>
-                        </a>
-                        <a href="https://github.com/jranthony703-source" target="_blank" class="contact-method">
-                            <i class="fab fa-github"></i>
-                            <div>
-                                <h4>GitHub</h4>
-                                <p>Check out my code</p>
-                            </div>
-                        </a>
-                        <a href="mailto:antonyosereke25@gmail.com" class="contact-method">
-                            <i class="fas fa-envelope"></i>
-                            <div>
-                                <h4>Email</h4>
-                                <p>antonyosereke25@gmail.com</p>
-                            </div>
-                        </a>
-                    </div>
-                </div>
+  <script src="/js/main.js" defer></script>
 
-                <form class="contact-form" id="contactForm">
-                    <div class="form-group">
-                        <label for="name">Name</label>
-                        <input type="text" id="name" name="name" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="email">Email</label>
-                        <input type="email" id="email" name="email" required>
-                    </div>
-
-                    <div class="form-group">
-                        <label for="message">Message</label>
-                        <textarea id="message" name="message" rows="5" required></textarea>
-                    </div>
-
-                    <button type="submit" class="btn btn-primary btn-block">
-                        <span class="btn-text">Send Message</span>
-                        <span class="btn-loader" style="display: none;">
-                            <i class="fas fa-spinner fa-spin"></i> Sending...
-                        </span>
-                    </button>
-
-                    <div class="form-message" id="formMessage"></div>
-                </form>
-            </div>
-        </div>
-    </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>Antonio Michael</h3>
-                    <p>Building the future, one line of code at a time.</p>
-                </div>
-
-                <div class="footer-links">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#home">Home</a></li>
-                        <li><a href="#about">About</a></li>
-                        <li><a href="#projects">Projects</a></li>
-                        <li><a href="#contact">Contact</a></li>
-                    </ul>
-                </div>
-
-                <div class="footer-social">
-                    <h4>Follow Me</h4>
-                    <div class="social-links">
-                        <a href="https://www.linkedin.com/in/anthony-sereke/" target="_blank" aria-label="LinkedIn">
-                            <i class="fab fa-linkedin"></i>
-                        </a>
-                        <a href="https://github.com/jranthony703-source" target="_blank" aria-label="GitHub">
-                            <i class="fab fa-github"></i>
-                        </a>
-                        <a href="https://twitter.com/antonio_michael" target="_blank" aria-label="Twitter">
-                            <i class="fab fa-twitter"></i>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <div class="footer-bottom">
-                <p>© 2025 Antonio Michael</p>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Scroll to Top Button -->
-    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
-        <i class="fas fa-arrow-up"></i>
-    </button>
-
-    <!-- JavaScript -->
-    <script src="/js/main.js"></script>
-
-    <!--Start of Tawk.to Script-->
-    <script type="text/javascript">
-        var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
-        (function(){
-            var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
-            s1.async=true;
-            s1.src='https://embed.tawk.to/68eedcd57690531950dd27cb/1j7igt8kt';
-            s1.charset='UTF-8';
-            s1.setAttribute('crossorigin','*');
-            s0.parentNode.insertBefore(s1,s0);
-        })();
-    </script>
-    <!--End of Tawk.to Script-->
+  <!--Start of Tawk.to Script-->
+  <script type="text/javascript">
+    var Tawk_API = Tawk_API || {}, Tawk_LoadStart = new Date();
+    (function () {
+      var s1 = document.createElement("script"), s0 = document.getElementsByTagName("script")[0];
+      s1.async = true;
+      s1.src = 'https://embed.tawk.to/68eedcd57690531950dd27cb/1j7igt8kt';
+      s1.charset = 'UTF-8';
+      s1.setAttribute('crossorigin', '*');
+      s0.parentNode.insertBefore(s1, s0);
+    })();
+  </script>
+  <!--End of Tawk.to Script-->
 </body>
 </html>
