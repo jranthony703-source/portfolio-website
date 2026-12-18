@@ -1,62 +1,17 @@
-# Antonio Michael - Personal Portfolio
+# antonio-michael.net
 
-A modern, responsive portfolio website showcasing Antonio Serekebrhan Michael's work as a Software Engineer at Citi Bank.
+Personal site of Antonio Michael, software engineer and founder of Bela Keyboard.
 
-## Features
+Static HTML, CSS and JavaScript with no build step, served by GitHub Pages from the `main` branch (custom domain in `CNAME`).
 
-- 🎨 Clean, minimalist design with smooth animations
-- 📱 Fully responsive mobile-first layout
-- 🌓 Dark/Light mode toggle
-- 📧 Contact form with Express.js backend
-- 🚀 Smooth scroll animations
-- ⚡ Fast and lightweight
+- `index.html`: the page
+- `css/styles.css`, `js/main.js`: styles and small scripts (theme, menu, contact button)
+- `images/`: profile picture and Bela icon
+- `Antonio_Michael_Resume.pdf`: résumé, generated from `resume/source.html`
 
-## Tech Stack
+To regenerate the résumé PDF:
 
-- HTML5
-- CSS3 (Custom styling with Tailwind-inspired utilities)
-- Vanilla JavaScript
-- Express.js (Backend)
-- GSAP (Animations)
-
-## Getting Started
-
-1. Install dependencies:
 ```bash
-npm install
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless --no-pdf-header-footer \
+  --print-to-pdf=Antonio_Michael_Resume.pdf "file://$PWD/resume/source.html"
 ```
-
-2. Run the development server:
-```bash
-npm run dev
-```
-
-3. Open your browser and navigate to:
-```
-http://localhost:3000
-```
-
-## Project Structure
-
-```
-├── public/
-│   ├── css/
-│   │   └── styles.css
-│   ├── js/
-│   │   └── main.js
-│   ├── images/
-│   └── favicon.ico
-├── views/
-│   └── index.html
-├── server.js
-├── package.json
-└── README.md
-```
-
-## Contact
-
-For inquiries, visit my [LinkedIn](https://www.linkedin.com/in/antonio-michael)
-
----
-
-© 2025 Antonio Michael | Built with ❤️ using Cursor AI
