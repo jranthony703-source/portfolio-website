@@ -328,3 +328,14 @@ code { font-family: var(--mono); font-size: .88em; background: var(--accent-soft
 .fab-item svg { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 720px) { .fab { right: 16px; bottom: 16px; } .fab-btn span { display: none; } .fab-btn { padding: 14px; } }
 @media (prefers-reduced-motion: reduce) { .fab-panel { animation: none; } }
+
+/* ---------- Small profile picture ---------- */
+.hero-grid.single { grid-template-columns: 1fr; }
+.hero-grid.single h1 { max-width: 15ch; }
+.hero-id { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+.avatar {
+  width: 76px; height: 76px; border-radius: 50%; object-fit: cover;
+  border: 3px solid var(--surface); box-shadow: 0 0 0 1px var(--line), var(--shadow);
+}
+.hero-grid.single .lead { max-width: 56ch; }
+@media (max-width: 720px) { .avatar { width: 64px; height: 64px; } }
