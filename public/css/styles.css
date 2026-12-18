@@ -300,3 +300,31 @@ code { font-family: var(--mono); font-size: .88em; background: var(--accent-soft
   .stats > div { padding: 18px; }
   .job { padding: 24px; }
 }
+
+/* ---------- Contact button ---------- */
+.fab { position: fixed; right: 24px; bottom: 24px; z-index: 60; display: flex; flex-direction: column; align-items: flex-end; gap: 12px; }
+.fab-btn {
+  display: inline-flex; align-items: center; gap: 8px; padding: 12px 18px; border-radius: 999px; cursor: pointer;
+  background: var(--text); color: var(--bg); border: 0; font: 600 15px var(--font); box-shadow: var(--shadow);
+  transition: transform .15s ease, opacity .25s ease;
+}
+.fab-btn:hover { transform: translateY(-1px); }
+.fab-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.fab-btn .i-close, .fab.open .fab-btn .i-open { display: none; }
+.fab.open .fab-btn .i-close { display: block; }
+.fab.dim .fab-btn { opacity: 0; pointer-events: none; transform: translateY(8px); }
+.fab-panel {
+  width: 280px; padding: 18px; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow);
+  animation: fabIn .18s ease;
+}
+@keyframes fabIn { from { opacity: 0; transform: translateY(6px); } }
+.fab-title { font-weight: 700; font-size: 16px; }
+.fab-sub { font-size: 13.5px; color: var(--muted); margin: 2px 0 12px; }
+.fab-item {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 12px; border-radius: 10px; border: 1px solid transparent;
+  background: none; color: var(--text); font: 500 15px var(--font); text-decoration: none; text-align: left; cursor: pointer;
+}
+.fab-item:hover { background: var(--accent-soft); }
+.fab-item svg { width: 18px; height: 18px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 720px) { .fab { right: 16px; bottom: 16px; } .fab-btn span { display: none; } .fab-btn { padding: 14px; } }
+@media (prefers-reduced-motion: reduce) { .fab-panel { animation: none; } }
